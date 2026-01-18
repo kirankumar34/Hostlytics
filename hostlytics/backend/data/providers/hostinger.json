@@ -1,0 +1,172 @@
+[
+    {
+        "name": "Premium Web Hosting",
+        "provider": "hostinger",
+        "type": "hosting",
+        "url": "https://www.hostinger.in/web-hosting#premium",
+        "currentPrice": 149,
+        "originalPrice": 599,
+        "renewalPrice": 249,
+        "tier": "standard",
+        "pricingOptions": [
+            {
+                "term": "1_month",
+                "price": 599,
+                "renewalPrice": 599,
+                "totalContractPrice": 599,
+                "discountName": "None",
+                "claimMethod": "None",
+                "savings": "0%"
+            },
+            {
+                "term": "12_months",
+                "price": 229,
+                "renewalPrice": 399,
+                "totalContractPrice": 2748,
+                "discountName": "Welcome Offer",
+                "claimMethod": "Auto-applied",
+                "savings": "42%"
+            },
+            {
+                "term": "48_months",
+                "price": 149,
+                "renewalPrice": 249,
+                "totalContractPrice": 7152,
+                "discountName": "Long Term Deal",
+                "claimMethod": "Auto-applied",
+                "savings": "75%"
+            }
+        ],
+        "bestCoupon": "Save 75% on 4-year term",
+        "specs": {
+            "storage": "100 GB SSD",
+            "bandwidth": "Unlimited",
+            "sites": "100",
+            "ssl": "Unlimited Free",
+            "email": "Free Email"
+        }
+    },
+    {
+        "name": "Business Web Hosting",
+        "provider": "hostinger",
+        "type": "hosting",
+        "url": "https://www.hostinger.in/web-hosting#business",
+        "currentPrice": 269,
+        "originalPrice": 699,
+        "renewalPrice": 499,
+        "tier": "premium",
+        "pricingOptions": [
+            {
+                "term": "1_month",
+                "price": 699,
+                "renewalPrice": 699,
+                "totalContractPrice": 699,
+                "discountName": "None",
+                "claimMethod": "None",
+                "savings": "0%"
+            },
+            {
+                "term": "12_months",
+                "price": 349,
+                "renewalPrice": 599,
+                "totalContractPrice": 4188,
+                "discountName": "Business Deal",
+                "claimMethod": "Auto-applied",
+                "savings": "40%"
+            },
+            {
+                "term": "48_months",
+                "price": 269,
+                "renewalPrice": 499,
+                "totalContractPrice": 12912,
+                "discountName": "Max Savings",
+                "claimMethod": "Auto-applied",
+                "savings": "60%"
+            }
+        ],
+        "bestCoupon": "Free CDN Included",
+        "specs": {
+            "storage": "200 GB NVMe",
+            "bandwidth": "Unlimited",
+            "sites": "100",
+            "ssl": "Unlimited Free",
+            "email": "Free Email"
+        }
+    },
+    {
+        "name": "Single Web Hosting",
+        "provider": "hostinger",
+        "type": "hosting",
+        "url": "https://www.hostinger.in/web-hosting#single",
+        "currentPrice": 69,
+        "originalPrice": 399,
+        "renewalPrice": 159,
+        "tier": "entry",
+        "pricingOptions": [
+            {
+                "term": "1_month",
+                "price": 399,
+                "renewalPrice": 399,
+                "totalContractPrice": 399,
+                "discountName": "None",
+                "claimMethod": "None",
+                "savings": "0%"
+            },
+            {
+                "term": "48_months",
+                "price": 69,
+                "renewalPrice": 159,
+                "totalContractPrice": 3312,
+                "discountName": "Starter Deal",
+                "claimMethod": "Auto-applied",
+                "savings": "80%"
+            }
+        ],
+        "bestCoupon": "80% Off Entry Plan",
+        "specs": {
+            "storage": "50 GB SSD",
+            "bandwidth": "100 GB",
+            "sites": "1",
+            "ssl": "Unlimited Free",
+            "email": "1 Account"
+        }
+    },
+    {
+        "name": "Cloud Startup",
+        "provider": "hostinger",
+        "type": "hosting",
+        "url": "https://www.hostinger.in/cloud-hosting#startup",
+        "currentPrice": 699,
+        "originalPrice": 1999,
+        "renewalPrice": 1299,
+        "tier": "high-traffic",
+        "pricingOptions": [
+            {
+                "term": "12_months",
+                "price": 899,
+                "renewalPrice": 1499,
+                "totalContractPrice": 10788,
+                "discountName": "Pro Power",
+                "claimMethod": "Auto-applied",
+                "savings": "40%"
+            },
+            {
+                "term": "48_months",
+                "price": 699,
+                "renewalPrice": 1299,
+                "totalContractPrice": 33552,
+                "discountName": "Cloud Deal",
+                "claimMethod": "Auto-applied",
+                "savings": "65%"
+            }
+        ],
+        "bestCoupon": "Dedicated IP Included",
+        "specs": {
+            "storage": "200 GB NVMe",
+            "bandwidth": "Unlimited",
+            "sites": "300",
+            "ssl": "Unlimited",
+            "email": "Free"
+        }
+    }
+]

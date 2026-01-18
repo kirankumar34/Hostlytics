@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Basic Plan",
+        "currentPrice": 249.00,
+        "renewalPrice": 499.00,
+        "currency": "INR",
+        "tier": "entry",
+        "specs": {
+            "storage": "10 GB",
+            "bandwidth": "Unmetered",
+            "sites": "1",
+            "ssl": true
+        },
+        "url": "https://www.bluehost.in/hosting/shared#basic"
+    },
+    {
+        "name": "Choice Plus",
+        "currentPrice": 429.00,
+        "renewalPrice": 999.00,
+        "currency": "INR",
+        "tier": "premium",
+        "specs": {
+            "storage": "40 GB",
+            "bandwidth": "Unmetered",
+            "sites": "3",
+            "ssl": true,
+            "domain": true,
+            "backup": "Daily"
+        },
+        "url": "https://www.bluehost.in/hosting/shared#choiceplus"
+    },
+    {
+        "name": "Online Store",
+        "currentPrice": 899.00,
+        "renewalPrice": 1499.00,
+        "currency": "INR",
+        "tier": "high-traffic",
+        "specs": {
+            "storage": "100 GB",
+            "bandwidth": "Unmetered",
+            "sites": "Unlimited",
+            "ssl": "Premium",
+            "ecommerce": true
+        },
+        "url": "https://www.bluehost.in/hosting/shared#store"
+    }
+]

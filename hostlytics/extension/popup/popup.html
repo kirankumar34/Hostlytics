@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hostlytics</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">H</span> Hostlytics
+      </div>
+      <div id="status-badge" class="badge">Checking...</div>
+    </header>
+
+    <main id="main-content" class="content">
+      <!-- Loading Skeleton -->
+      <div id="loading-state" class="skeleton-loader">
+        <div class="skeleton-line title"></div>
+        <div class="skeleton-line price"></div>
+        <div class="skeleton-line chart"></div>
+      </div>
+
+      <!-- Data Display -->
+      <div id="data-state" class="hidden fade-in">
+
+        <!-- Context Header (If on a provider site) -->
+        <div id="context-banner" class="context-banner hidden">
+          <span>You are on:</span> <strong id="current-provider">Hostinger</strong>
+        </div>
+
+        <!-- Global Best Deal -->
+        <div class="best-deal-card">
+          <div class="deal-tag">🏆 BEST VALUE</div>
+          <div class="deal-content">
+            <div class="deal-provider" id="best-provider">Provider</div>
+            <div class="deal-price">
+              <span class="currency">₹</span><span id="best-price">0</span><span class="period">/mo</span>
+            </div>
+            <div class="deal-name" id="best-plan">Plan Name</div>
+          </div>
+          <a href="#" id="best-link" class="deal-btn" target="_blank">View</a>
+        </div>
+
+        <!-- Toolbar -->
+        <div class="toolbar">
+          <button id="export-btn" class="tool-btn">📄 Export CSV</button>
+          <button id="alert-toggle-btn" class="tool-btn">🔔 Set Alert</button>
+        </div>
+
+        <!-- Alert Form (Hidden) -->
+        <div id="alert-form" class="alert-form hidden">
+          <h4>Create Price Alert</h4>
+          <input type="email" id="alert-email" placeholder="Your Email" required />
+          <input type="number" id="alert-price" placeholder="Target Price (₹)" required />
+          <div class="form-actions">
+            <button id="save-alert-btn">Save</button>
+            <button id="cancel-alert-btn" class="secondary">Cancel</button>
+          </div>
+        </div>
+
+        <!-- Provider List -->
+        <div class="market-list-section">
+          <h3>Market Overview (INR)</h3>
+          <div id="market-list" class="market-list">
+            <!-- Injected via JS -->
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Error State -->
+      <div id="error-state" class="hidden error-msg">
+        <p>Could not load market data.</p>
+        <button id="retry-btn">Retry</button>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span id="last-updated">Updated: Just now</span>
+      <a href="#" id="dashboard-link">Full Dashboard &rarr;</a>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+
+</html>

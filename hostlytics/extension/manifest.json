@@ -1,0 +1,40 @@
+{
+    "manifest_version": 3,
+    "name": "Hostlytics - Price Tracker",
+    "version": "1.0",
+    "description": "Track and compare hosting and domain prices.",
+    "permissions": [
+        "storage",
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "http://localhost:5000/*",
+        "*://*.hostinger.com/*",
+        "*://*.hostinger.in/*",
+        "*://*.godaddy.com/*",
+        "*://*.namecheap.com/*",
+        "*://*.bluehost.com/*",
+        "*://*.wix.com/*",
+        "*://*.wordpress.com/*"
+    ],
+    "action": {
+        "default_popup": "popup/popup.html"
+    },
+    "background": {
+        "service_worker": "scripts/background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.hostinger.com/*",
+                "*://*.godaddy.com/*",
+                "*://*.namecheap.com/*",
+                "*://*.bluehost.com/*"
+            ],
+            "js": [
+                "scripts/content.js"
+            ]
+        }
+    ]
+}

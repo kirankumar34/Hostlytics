@@ -1,0 +1,61 @@
+[
+    {
+        "name": "Web Hosting Starter",
+        "currentPrice": 219.00,
+        "renewalPrice": 499.00,
+        "currency": "INR",
+        "tier": "entry",
+        "specs": {
+            "storage": "10 GB",
+            "bandwidth": "Unmetered",
+            "sites": "1",
+            "ssl": true
+        },
+        "url": "https://www.godaddy.com/en-in/hosting/web-hosting#starter"
+    },
+    {
+        "name": "Web Hosting Economy",
+        "currentPrice": 449.00,
+        "renewalPrice": 799.00,
+        "currency": "INR",
+        "tier": "standard",
+        "specs": {
+            "storage": "25 GB",
+            "bandwidth": "Unmetered",
+            "sites": "1",
+            "ssl": true,
+            "domain": true
+        },
+        "url": "https://www.godaddy.com/en-in/hosting/web-hosting#economy"
+    },
+    {
+        "name": "Web Hosting Deluxe",
+        "currentPrice": 699.00,
+        "renewalPrice": 1099.00,
+        "currency": "INR",
+        "tier": "premium",
+        "specs": {
+            "storage": "50 GB",
+            "bandwidth": "Unmetered",
+            "sites": "10",
+            "ssl": true,
+            "domain": true
+        },
+        "url": "https://www.godaddy.com/en-in/hosting/web-hosting#deluxe"
+    },
+    {
+        "name": "Web Hosting Ultimate",
+        "currentPrice": 1199.00,
+        "renewalPrice": 1699.00,
+        "currency": "INR",
+        "tier": "high-traffic",
+        "specs": {
+            "storage": "100 GB",
+            "bandwidth": "Unmetered",
+            "sites": "50",
+            "ssl": true,
+            "power": "2x Processing"
+        },
+        "url": "https://www.godaddy.com/en-in/hosting/web-hosting#ultimate"
+    }
+]

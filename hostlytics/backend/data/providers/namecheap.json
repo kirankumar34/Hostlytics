@@ -1,0 +1,45 @@
+[
+    {
+        "name": "Stellar",
+        "currentPrice": 169.00,
+        "renewalPrice": 349.00,
+        "currency": "INR",
+        "tier": "entry",
+        "specs": {
+            "storage": "20 GB",
+            "bandwidth": "Unmetered",
+            "sites": "3",
+            "ssl": true
+        },
+        "url": "https://www.namecheap.com/hosting/shared#stellar"
+    },
+    {
+        "name": "Stellar Plus",
+        "currentPrice": 269.00,
+        "renewalPrice": 549.00,
+        "currency": "INR",
+        "tier": "standard",
+        "specs": {
+            "storage": "Unmetered",
+            "bandwidth": "Unmetered",
+            "sites": "Unlimited",
+            "ssl": true,
+            "backup": "Auto"
+        },
+        "url": "https://www.namecheap.com/hosting/shared#stellarplus"
+    },
+    {
+        "name": "Stellar Business",
+        "currentPrice": 449.00,
+        "renewalPrice": 899.00,
+        "currency": "INR",
+        "tier": "premium",
+        "specs": {
+            "storage": "50 GB Cloud",
+            "bandwidth": "Unmetered",
+            "sites": "Unlimited",
+            "ssl": "Premium"
+        },
+        "url": "https://www.namecheap.com/hosting/shared#business"
+    }
+]
